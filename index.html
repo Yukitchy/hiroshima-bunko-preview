@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<script>if(location.hostname==='bunko.animesenseijp.com')location.replace('https://bunko.yuukipodcast.com'+location.pathname+location.search+location.hash);</script>
+<title>日常をつなぐ</title>
+
+
+
+<style>
+*{box-sizing:border-box}
+html{ -webkit-text-size-adjust:100% }
+body{margin:0;background:#ffffff;color:#111418;
+  font-family:"Hiragino Sans",system-ui,sans-serif;
+  line-height:1.85;line-break:strict;overflow-wrap:break-word;word-break:normal;
+  font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+a{color:#111418}
+.mincho{font-family:"Hiragino Sans",system-ui,sans-serif}
+h1,h2,h3{line-height:1.4}
+img{max-width:100%}
+.muted{color:#6b7280}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:#fff;
+  color:#374151;font-size:.8rem;margin:2px 4px 2px 0;text-decoration:none;border:1px solid #e8eaee}
+.pill:hover{background:#f3f4f6}
+mark{background:linear-gradient(transparent 46%,#ffe45e 46%);color:inherit}
+hr{border:0;border-top:1px solid #e8eaee;margin:28px 0}
+.btn{display:inline-block;background:#111418;color:#fff;padding:9px 16px;
+  border-radius:999px;text-decoration:none;font-size:.9rem}
+footer{margin:48px 0 40px;color:#9ca3af;font-size:.8rem;text-align:center}
+
+.crumbrow{display:flex;align-items:center;gap:10px;padding:16px 0 0;flex-wrap:wrap}
+.crumb-back{display:inline-flex;align-items:center;gap:4px;color:#6b7280;text-decoration:none;
+  background:#fff;border:1px solid #e8eaee;border-radius:999px;padding:2px 10px;font-size:.78rem;
+  font-weight:600;line-height:1.55;flex-shrink:0}
+.crumb-back:hover{border-color:var(--c);color:var(--c)}
+.crumbrow .show{color:var(--c);font-weight:700;font-size:.85rem;min-width:0}
+.crumbrow .show a{color:inherit;text-decoration:none}
+.crumbrow .show a:hover{text-decoration:underline}
+.ahead{border-bottom:3px solid var(--c);padding-bottom:14px;margin-bottom:8px;margin-top:10px}
+.ahead h1{font-size:1.7rem;margin:.25em 0 .1em;line-height:1.45}
+.ameta{color:#6b7280;font-size:.82rem;margin:6px 0}
+.player{background:#fff;border:1px solid #e8eaee;border-radius:10px;padding:14px;margin:14px 0}
+audio{width:100%;height:38px}
+.sptitle{overflow:hidden;white-space:nowrap;margin:0 0 8px;font-size:.85rem;font-weight:700;color:#374151}
+.sptitle .sptq{display:inline-block;white-space:nowrap}
+.sptitle .sptq.roll{animation:mqroll 12s linear infinite}
+@media (prefers-reduced-motion: reduce){.sptitle .sptq.roll{animation:none}}
+.spembed{border:none;border-radius:14px;margin:6px 0 2px;display:block;height:152px}
+.spactions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px}
+.spbtn{font-size:.8rem;font-weight:700;text-decoration:none;border-radius:999px;padding:7px 14px}
+.spbtn.follow{background:#1db954;color:#fff}
+.spbtn.rate{border:1.5px solid #1db954;color:#128a3e;background:#fff}
+.sphint{font-size:.7rem;color:#6b7280}
+.takeaways{background:#fff;border:1px solid #e8eaee;border-left:3px solid var(--c);border-radius:8px;padding:14px 18px;margin:16px 0 6px}
+.takeaways .tk-h{font-weight:700;font-size:.85rem;color:var(--c);letter-spacing:.06em;margin-bottom:8px}
+.takeaways ul{margin:0;padding-left:1.2em}
+.takeaways li{font-size:.92rem;line-height:1.7;margin:4px 0}
+.chap{font-size:1.25rem;font-weight:700;margin:34px 0 8px;padding:0 0 8px 0;border-bottom:1px solid #e8eaee}
+.summary{background:#f3f4f6;border-radius:8px;padding:10px 14px;color:#374151;
+  font-size:.92rem;margin:8px 0 16px}
+.bubble{max-width:100%;margin:12px 0;padding:2px 0 2px 14px;border-left:3px solid #d9dde3}
+.bubble .who{font-size:.82rem;font-weight:700;color:#111418;margin-bottom:3px}
+.bubble .say{cursor:pointer}
+.bubble.s0{border-left-color:var(--c)}
+.bubble.s1{border-left-color:#475569}
+.bubble.s2{border-left-color:#7d6bb0}
+.bubble.s3{border-left-color:#c0392b}
+.bubble.s4{border-left-color:#2f8f7f}
+.bubble.s5{border-left-color:#9aa2ad}
+.bubble.s0 .who{color:var(--c)}
+.bubble.s1 .who{color:#475569}
+.bubble.s2 .who{color:#7d6bb0}
+.bubble.s3 .who{color:#c0392b}
+.bubble.s4 .who{color:#2f8f7f}
+.bubble.s5 .who{color:#9aa2ad}
+p{margin:12px 0}
+.prevnext{display:flex;gap:10px;margin:30px 0 10px;flex-wrap:wrap}
+.navbtn{flex:1;min-width:180px;background:#fff;border:1px solid #e8eaee;border-radius:10px;
+  padding:10px 14px;text-decoration:none;color:#111418;font-size:.9rem}
+.navbtn span{display:block;color:#6b7280;font-size:.72rem;margin-bottom:2px}
+.relh{font-size:1.05rem;margin:26px 0 8px}
+.related{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.relitem{background:#fff;border:1px solid #e8eaee;border-radius:10px;padding:11px 13px;
+  text-decoration:none;color:#111418}
+.relitem b{display:block;font-size:.95rem;line-height:1.4}
+.relitem span{color:#6b7280;font-size:.75rem}
+.toc{background:#fff;border:1px solid #e8eaee;border-radius:8px;padding:10px 16px;margin:14px 0 6px}
+.toc-h{font-weight:700;font-size:.85rem;color:var(--c);letter-spacing:.06em;margin-bottom:4px}
+.toc ol{margin:0;padding:0;list-style:none}
+.tocitem{display:flex;align-items:baseline;gap:10px;padding:8px 2px;text-decoration:none;color:#111418;
+  border-top:1px solid #f0ebe3;font-size:.92rem;line-height:1.5}
+.toc li:first-child .tocitem{border-top:none}
+.tocitem:hover .ttxt{color:var(--c)}
+.tocitem .tnum{flex-shrink:0;width:20px;height:20px;border-radius:50%;background:var(--c);color:#fff;
+  font-size:.7rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;
+  font-variant-numeric:tabular-nums;transform:translateY(2px)}
+.tocitem .ttxt{flex:1;min-width:0}
+.tocitem .ttime{flex-shrink:0;color:#9ca3af;font-size:.75rem;font-variant-numeric:tabular-nums}
+.tocitem.now .ttxt{color:var(--c);font-weight:700}
+.tsc{font-size:.72rem;font-weight:600;color:#9ca3af;text-decoration:none;
+  margin-left:7px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.tsc:hover{color:var(--c)}
+.tsc::before{content:"▶ ";font-size:.6rem}
+.refs{background:#fff;border:1px solid #e8eaee;border-left:3px solid var(--c);
+  border-radius:8px;padding:14px 18px;margin:28px 0 6px}
+.refs .ref-h{font-weight:700;font-size:.85rem;color:var(--c);letter-spacing:.06em;margin-bottom:8px}
+.refs ul{margin:0;padding-left:1.2em}
+.refs li{font-size:.92rem;line-height:1.8;margin:6px 0}
+.refs a{font-weight:600}
+.refs .refurl{display:block;color:#9ca3af;font-size:.72rem;word-break:break-all}
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.bubble{transition:background .3s}
+.bubble.playing{background:#f6f7f9}
+.bubble.qhit{background:#fffad9;transition:background 1.2s}
+.miniplayer{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));
+  max-width:660px;margin:0 auto;background:#eceef1;
+  border:none;border-radius:999px;color:#111418;
+  display:flex;align-items:center;gap:10px;padding:9px 12px;
+  box-shadow:0 4px 16px rgba(17,20,24,.15);z-index:50}
+.mp-btn{width:46px;height:46px;border-radius:50%;border:none;background:var(--c);color:#fff;
+  font-size:1.05rem;cursor:pointer;flex-shrink:0}
+.mp-info{min-width:0;flex-shrink:1}
+.mp-title{font-size:.78rem;font-weight:700;white-space:nowrap;overflow:hidden;max-width:150px;color:#111418}
+.mp-title .mq{display:inline-block;white-space:nowrap}
+.mp-title .mq.roll{animation:mqroll 9s linear infinite}
+@keyframes mqroll{0%,12%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.mp-title .mq.roll{animation:none}}
+.mp-time{font-size:.7rem;color:#6b7280;font-variant-numeric:tabular-nums}
+.mp-seekwrap{flex:1;position:relative;min-width:50px;display:flex;align-items:center}
+.mp-seek{width:100%;min-width:0;accent-color:var(--c)}
+.mp-marks{position:absolute;left:8px;right:8px;top:50%;height:0;pointer-events:none}
+.mp-mark{position:absolute;width:3px;height:14px;background:#111418;
+  border-radius:2px;transform:translate(-50%,-50%);
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.92)}
+.mp-chap{border:1px solid #c6ccd4;background:transparent;color:#374151;
+  border-radius:10px;padding:6px 9px;font-size:.85rem;cursor:pointer;flex-shrink:0}
+.chapsheet{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));
+  max-width:660px;margin:0 auto;background:#fff;border:1px solid #e8eaee;border-radius:12px;
+  box-shadow:0 8px 24px rgba(17,20,24,.22);z-index:60;padding:8px;
+  display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chapsheet::-webkit-scrollbar{display:none}
+.chapsheet[hidden]{display:none}
+.chapitem{flex-shrink:0;display:inline-flex;gap:6px;align-items:center;background:#f3f4f6;
+  border:1px solid #e8eaee;font-family:inherit;padding:6px 12px;font-size:.82rem;cursor:pointer;
+  border-radius:999px;color:#111418;white-space:nowrap}
+.chapitem.now{background:#fff;border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c);font-weight:700}
+.chapitem .ct{color:var(--c);font-weight:700;font-variant-numeric:tabular-nums;
+  font-size:.78rem;flex-shrink:0}
+.mp-rate{border:1px solid #c6ccd4;background:transparent;color:#374151;border-radius:10px;padding:6px 8px;
+  font-size:.73rem;cursor:pointer;flex-shrink:0}
+.ratemodal{position:fixed;inset:0;background:rgba(17,20,24,.5);z-index:100;
+  display:flex;align-items:center;justify-content:center;padding:18px}
+.ratemodal[hidden]{display:none}
+.rm-card{background:#fff;border:1px solid #e8eaee;border-radius:12px;padding:20px;
+  max-width:420px;width:100%;position:relative}
+.rm-x{position:absolute;top:8px;right:12px;border:none;background:none;font-size:1.5rem;
+  line-height:1;cursor:pointer;color:#6b7280}
+.rm-h{font-size:1.1rem;margin:2px 0 12px}
+.rm-steps{margin:0 0 14px;padding-left:1.3em;color:#374151;font-size:.92rem;line-height:1.7}
+.rm-shots{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
+.rm-shot{position:relative;display:inline-block;flex-shrink:0}
+.rm-shots img{height:280px;width:auto;border:1px solid #e8eaee;border-radius:8px;display:block}
+.rm-mark{position:absolute;width:34px;height:34px;border:3px solid #1db954;border-radius:50%;
+  transform:translate(-50%,-50%);background:rgba(29,185,84,.12);
+  animation:rmpulse 1.6s ease-out infinite;display:flex;align-items:center;justify-content:center}
+.rm-mark b{background:#1db954;color:#fff;font-size:.6rem;width:15px;height:15px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;position:absolute;top:-7px;right:-7px;font-style:normal}
+.rm-mark.wide{width:58%;height:4.8%;border-radius:999px}
+@keyframes rmpulse{0%{box-shadow:0 0 0 0 rgba(29,185,84,.5)}100%{box-shadow:0 0 0 12px rgba(29,185,84,0)}}
+@media (prefers-reduced-motion: reduce){.rm-mark{animation:none}}
+.rm-actions{display:flex;gap:10px;align-items:center}
+.rm-open{background:#1db954;color:#fff;text-decoration:none;font-weight:700;
+  border-radius:999px;padding:9px 16px;font-size:.9rem}
+.rm-cancel{border:1px solid #e8eaee;background:#fff;border-radius:999px;padding:9px 16px;
+  font-size:.9rem;cursor:pointer;color:#374151}
+.crumb-shelf{margin-left:auto;text-decoration:none;color:#1aa34a;font-weight:700;font-size:.86rem}
+.shelfbar{display:flex;gap:10px;align-items:center;margin:10px 0 4px}
+.shelf-save{flex:1;font-family:inherit;font-size:.96rem;font-weight:700;cursor:pointer;
+  padding:11px 14px;border-radius:999px;transition:.14s;
+  border:1.5px solid #1aa34a;background:#fff;color:#1aa34a}
+.shelf-save[data-on="1"]{background:#1aa34a;color:#fff}
+.shelf-save:active{transform:scale(.99)}
+.shelf-go{flex:none;text-decoration:none;color:#6b7280;font-weight:700;font-size:.84rem;
+  border:1px solid #e8eaee;border-radius:999px;padding:10px 14px;white-space:nowrap}
+@media (max-width:520px){
+  .wrap{padding-left:14px;padding-right:14px}
+  .ahead h1{font-size:1.4rem}
+  .bubble{max-width:94%;font-size:.95rem}
+  .mp-title{max-width:96px}
+}
+
+.prompts{background:#fff;border:1px solid #e8eaee;border-left:3px solid var(--c);border-radius:8px;
+  padding:12px 18px;margin:26px 0 6px}
+.prompts>summary{font-weight:700;font-size:.85rem;color:var(--c);letter-spacing:.06em;
+  cursor:pointer;list-style:none;line-height:1.6}
+.prompts>summary::-webkit-details-marker{display:none}
+.prompts>summary::after{content:"　▼ ひらく";color:#9ca3af;font-size:.72rem;letter-spacing:0}
+.prompts[open]>summary::after{content:"　▲ とじる"}
+.pcard{position:relative;border-top:1px solid #f0ebe3;padding:14px 0 2px;margin-top:12px}
+.prompts .pcard:first-of-type{border-top:none}
+.pcard h4{margin:0 92px 2px 0;font-size:1rem;line-height:1.5}
+.pcard .puse{color:#6b7280;font-size:.8rem;margin:0 0 8px;line-height:1.6}
+.pcard pre{white-space:pre-wrap;word-break:break-word;background:#f7f8fa;border:1px solid #e8eaee;
+  border-radius:8px;padding:12px 14px;margin:0;font-size:.86rem;line-height:1.75;font-family:inherit}
+.pcopy{position:absolute;top:12px;right:0;font-family:inherit;font-size:.78rem;font-weight:700;
+  cursor:pointer;background:#fff;border:1px solid #e8eaee;border-radius:999px;padding:5px 11px;color:#374151}
+.pcopy:active{transform:scale(.98)}
+.psrc{display:inline-block;margin-top:8px;font-size:.78rem;color:#6b7280;text-decoration:none}
+.psrc:hover{color:var(--c)}
+.pnote{color:#6b7280;font-size:.75rem;line-height:1.6;margin:14px 0 2px}
+
+.pen-badge{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));
+  z-index:80;background:#fff;color:#c0392b;border:1px solid #c0392b;border-radius:999px;
+  padding:7px 13px;font-size:.76rem;font-weight:700;opacity:.92;pointer-events:none;
+  box-shadow:0 2px 8px rgba(192,57,43,.2)}
+.pen-fab{position:absolute;z-index:100;background:#c0392b;color:#fff;border:none;border-radius:999px;
+  padding:9px 15px;font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap;
+  box-shadow:0 4px 14px rgba(192,57,43,.45)}
+.pen-fab[hidden]{display:none}
+.pen-modal{position:fixed;inset:0;background:rgba(17,20,24,.5);z-index:110;
+  display:flex;align-items:flex-end;justify-content:center;padding:0}
+.pen-modal[hidden]{display:none}
+.pen-card{background:#fff;border-radius:16px 16px 0 0;padding:20px;width:100%;
+  max-width:480px;box-shadow:0 -8px 24px rgba(17,20,24,.2)}
+@media (min-width:520px){.pen-modal{align-items:center;padding:18px}.pen-card{border-radius:16px}}
+.pen-card h3{margin:0 0 12px;font-size:1.05rem;color:#c0392b}
+.pen-quote{background:#fdf1ef;border-left:3px solid #c0392b;padding:10px 12px;
+  font-size:.88rem;color:#374151;border-radius:6px;margin-bottom:12px;max-height:120px;overflow-y:auto}
+.pen-card textarea{width:100%;min-height:100px;border:1px solid #e8eaee;border-radius:8px;
+  padding:10px;font-size:.95rem;font-family:inherit;resize:vertical}
+.pen-actions{display:flex;gap:10px;margin-top:14px}
+.pen-actions button{flex:1;min-height:44px;border-radius:999px;font-size:.9rem;cursor:pointer}
+.pen-send{background:#c0392b;color:#fff;border:none;font-weight:700}
+.pen-cancel{background:#fff;border:1px solid #e8eaee;color:#374151}
+.pen-err{color:#c0392b;font-size:.82rem;margin-top:8px}
+.pen-err[hidden]{display:none}
+.pen-toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));
+  transform:translateX(-50%);background:#111418;color:#fff;padding:10px 18px;
+  border-radius:999px;font-size:.85rem;z-index:120}
+</style>
+</head><body>
+<div class="wrap" style="--c:#c0392b">
+<div class="crumbrow"><a class="crumb-back" href="https://yukitchy.github.io/hiroshima-tsuarogu-preview/">← つあろぐのページへ</a><span class="show">広島ピースツアー（参加記）</span></div>
+<div class="ahead">
+  <h1 class="mincho">日常をつなぐ</h1>
+  <div class="ameta">2026-11-29 ・ 再生245分 ・ 読了8分</div>
+  <div><a class="pill" href="#" data-tag="インバウンド・ツアー">インバウンド・ツアー</a><a class="pill" href="#" data-tag="地域ローカル">地域ローカル</a><a class="pill" href="#" data-tag="メンタル・生き方">メンタル・生き方</a></div>
+</div>
+<div class="player"></div>
+
+<script>window.BOOK={"u": "/hiroshima/hiroshima-peace-tour-2026-11-29/", "t": "日常をつなぐ", "s": "広島ピースツアー", "em": "🕊️", "e": "hiroshima-peace-tour-2026-11-29", "c": "#c0392b", "au": "", "r": "8"};</script>
+<div class="takeaways"><div class="tk-h">⚡ この回で得られること</div><ul><li>広島は被爆の歴史だけでなく、今の暮らしと復興も含めて伝えられている</li><li>地形と物流から話を始めると、軍事都市になった理由まで一本でつながる</li><li>犠牲者の数は、一人ひとりの体験の集まりとして語られる</li><li>ガイドは知識を全部話さず、ゲストの関心に合わせて選んで話す</li></ul></div>
+
+<section id="ch1"><div class="summary">この記事は、石飛さんの電動自転車ツアー（2026-11-29）の録音をもとにした参加記です。話の流れは録音どおりですが、一部は要約しています。数字や固有名詞は録音から拾ったもので、公開前に石飛さんの確認を受ける予定です。ツアーの写真や行程は [つあろぐのページ](<a href="https://yukitchy.github.io/hiroshima-tsuarogu-preview/" target="_blank" rel="noopener">https://yukitchy.github.io/hiroshima-tsuarogu-preview/</a>) にあります。</div></section><section id="ch2"><h2 class="chap mincho">1. 走り出す前に、そして「今の広島」</h2><div class="summary">電動自転車の操作を確かめたあと、石飛さんがこのツアーで伝えたいことを話す。</div><p>星乃珈琲店の前で、まず電動自転車の使い方を教わる。アシストは「スマート」に設定し、ギアは基本的に3。1にすると「ハムスターみたいに回されてしまう」ので、疲れたら2にする。ブレーキは力が強いので、<mark>「優しく握手」するように握る</mark>。ベルは「気分が上がったら鳴らしてくれたらうれしい」と笑う。</p><p>隊列は左側を一列で、ガイドについて走る。6人だと車列はおよそ50メートルになる。右折、左折、徐行、停止のハンドサインも、全員でその場で練習した。</p><p>走り出す前の大手町で、石飛さんは自己紹介をする。ガイドネームは「Toby」で、これからは「Forever Toby」と呼んでほしいという。広島で育ち、子どもの頃から平和公園や原爆ドームが身近にあった。</p><p>約10年前、広島に戻って何をするか考えていた頃のことを、石飛さんはこう話す。</p><div class="bubble s0"><div class="who">石飛</div><div class="say">平和公園を歩く海外の人が、資料館を出ると表情を変えている。その人たちは帰ったあと、広島を「いい街だった」と話すのか、「かわいそうな街だった」と話すのか。自分が知っている街との間に、ギャップを感じました。</div></div><p>自分には戦争の爪痕を直接見た記憶がない。広島には、歌を歌ったり、夜に飲みに行ったり、結婚して子どもを育てたりする日常がある。ビルが建ち、人が暮らす<mark>「今の広島」も見てほしい</mark>。そのために、街が被害から復活した歩みも伝える。話は約400年前の成り立ちから始め、戦前・戦中・戦後の三部に分け、平和公園のあとは郊外へ向かって復興まで話す、という構成だった。</p></section><section id="ch3"><h2 class="chap mincho">2. 地形から軍事都市へ</h2><div class="summary">写真や地図を手がかりに、広島の成り立ちと戦前の姿をたどる。</div><p>最初に、チーム名「そこいこ」を覚えるために声を出して写真を撮る。ツアーは質問や想像を交えて楽しんでほしい、と石飛さんは言う。地下道に入ると、そこを「タイムトンネル」に見立てる。分かれ道は、右へ行けば戦前、左へ行けば戦後。</p><p>話は約400年前に戻る。当時の広島には、いまの街の多くの場所に海が広がっていた。戦国時代は守りやすい山に拠点を置いたが、平和な時代になると物流や経済を考え、海沿いに城を築いた。瀬戸内海の島々に船を停めやすく、人や物が集まった。</p><p>城を築き、干拓で土地を少しずつ広げた。農業に向かない中心部では、熊野筆や針、仏壇といったものづくりが進んだ。近代になると、広島は武器や軍服を作る軍事都市になる。呉の海軍、広島の陸軍、城のまわりの軍事拠点。<mark>地形から物流、産業、軍事都市化へ</mark>と、戦前までの歴史が一本につながった。</p><p>写真の鳥居は、広島市民球場の跡地にあった五穀神社のもので、いまは広島城内に移されている。こうした建物や構造物を「被爆遺産」と呼ぶ。</p></section><section id="ch4"><h2 class="chap mincho">3. 記憶をつなぐ公園</h2><div class="summary">平和記念公園の設計と、原爆ドームを残すかどうかの議論。</div><p>原爆投下のあとも、広島には多くの人が住み続けた。焼け野原にバラックや闇市が広がり、暮らしを立て直すには街の計画が要った。戦争が終わって5年後、広島市は「平和都市計画」を定める。</p><p>平和を祈る場所を作る計画には、全国から100を超える設計案が集まり、丹下健三が選ばれた。将来は世界中から人が訪れると見越して、中島町全体を公園にする構想を示したという。</p><p>慰霊碑の形について、石飛さんは参加者に問いかける。碑の中央には被爆者の名簿が納められ、亡くなった人の名前が毎年加わる。碑の屋根の形は、その名簿を雨風から守る姿を表している。</p><p>原爆ドームを残すかどうかでは、意見が分かれた。つらい記憶がよみがえるから壊してほしいという人がいた。丹下健三は、<mark>「人は忘れてしまう生き物だから」</mark>残すべきだと考えた。</p><p>資料館、噴水、慰霊碑、平和の灯火、原爆ドームは、一直線に並ぶ。これを「平和の軸線」と呼び、丹下さんへの敬意を込めて「タンゲライン」と呼ぶ人もいる。のちに建った建物や道にも、この考えが受け継がれている。</p><div class="bubble s0"><div class="who">石飛</div><div class="say">被爆者の記憶を、どう次の世代へ伝えるか。ずっと考えてきました。聞いてくれる人がいることで、話は次へ伝わっていきます。ガイドの仕事に誇りを持っています。</div></div></section><section id="ch5"><h2 class="chap mincho">4. 基町――日常を奪われた街</h2><div class="summary">防空作戦室の跡や被爆樹木を訪ね、原爆が奪ったものを考える。</div><p>基町では、地下に残る中国軍管区司令部の防空作戦室の跡を見る。通信施設で働いていた女学生たちは、爆心地から約800メートルの場所で被爆した。「広島が新型爆弾にやられました」という第一報は、ここから伝えられたという。</p><p>被爆樹木のユーカリは、幹が折れても芽吹き、被爆後も成長を続けている。広島の人にとっては、かわいそうな木ではなく、<mark>勇気をくれる木</mark>なのだと石飛さんは話す。</p><p>原爆ドームは、元は産業奨励館で、1915年に完成した。クイズ形式で参加者に元の用途を当てさせる。川の物流とT字型の橋をたどると、中島町がかつて広島の中心だったことが見えてくる。店舗兼住宅が並び、約4,000人が暮らしていた。</p><p>そのうえで、石飛さんは参加者に尋ねる。1945年8月6日の朝8時15分ごろ、あなたは何をしていますか。</p><div class="bubble s0"><div class="who">石飛</div><div class="say">原爆が奪ったのは、特別なものだけではありません。当たり前に来るはずだった一日、<mark>日常</mark>です。</div></div><p>爆発の高度や火球、熱線のことを説明し、被爆直後の街と人々の様子が描かれる。「これは遠い昔の話ではなく、今からたった81年前に、この街で起きたことです」と締めた。</p></section><section id="ch6"><h2 class="chap mincho">5. 数字の向こうにいる一人ひとり</h2><div class="summary">病院に残る被爆の痕跡と、路面電車が3日で走り出した話。</div><p>広島赤十字病院では、被爆直後の写真と今の建物を見比べる。建て替えの際、被爆した建物の窓を記念物として残していて、変形した窓枠が爆風の強さを物語る。</p><p>原爆が何をもたらしたかを、石飛さんはいくつかに分けて話す。倒壊した家の下敷きになった家族を助けようとしても、逃げるしかなかった人たちがいた。</p><div class="bubble s0"><div class="who">石飛</div><div class="say">14万人であれば、14万通りのこういう話があるんです。</div></div><p>犠牲者の数の向こうには、それぞれの体験がある。原爆は自然現象ではなく、人間が作り、投下したものだと、石飛さんははっきり言う。</p><p>参加者から「広島の人たちは、私たちのことをどう思っているのか」という質問が出る。答えとして石飛さんは、被爆二世のガイドの祖父の言葉を紹介する。「世界中に友達を作りなさい」。戦争は、相手を一人の人間として見えにくくする。友達の家に、爆弾を落とせるか。</p><p>日赤病院前駅の近くでは、路面電車の話になる。朝の通勤時間には多くの電車が走っていた。被爆後、再び動くまでに何日かかったか、と石飛さんは尋ねる。答えは<mark>3日</mark>。電線を引き直し、線路のがれきを市民が片づけ、動かなくなった車両は別の場所から運んだ。走る電車の姿は、絶望していた人々を勇気づけたのではないか、と石飛さんは語る。</p><p>広島電鉄で聞いた話として、再開を手伝った女学生と弟が再会したという逸話も紹介された。ただし書籍には残っておらず、真偽は確かでないとも添えた。車両番号「651」「652」は、広島にいる間に探してほしいという。</p><p>公園の木々については、被爆樹木は158本と説明する。戦後は草木が生えないと言われるほどの被害があり、周囲の木々は人の手で植えられた。世界各地から木が送られた運動にも触れ、街路樹の一本一本を特別なものとして見てほしいと伝えた。</p></section><section id="ch7"><h2 class="chap mincho">6. 平和大通りで</h2><div class="summary">ツアーの終わりに、広島の街を人生になぞらえた石飛さんの言葉。</div><p>平和大通りの木々は、各地を代表する木として植えられ、復興への思いが込められているという。石飛さん自身も、2020年まで近くにある像に気づかなかった。コロナ禍でルートを見直し、医療従事者の慰霊碑を調べていたときに見つけたと話す。写真と今の景色を比べると、木々が育ち、見え方が変わっていた。</p><p>慰霊碑のそばで、石飛さんは広島の街を人生になぞらえる。人も街も、つらい経験を抱えながら成長する。広島が復活したことや、このツアーで笑顔で会えたことを思い出してほしい、と参加者に語りかけた。</p><p>そして、ツアーの最後にお土産を渡す。</p><div class="bubble s0"><div class="who">石飛</div><div class="say">人との出会いや協力を通じて、<mark>一人ひとりが平和を作っていける</mark>。その考えを持ち帰ってください。</div></div><p>参加者にも感想を聞いた。木々や、人々の背景にある話、友達を作ることについて、それぞれが感じたことを語る。以前から参加したかったという人は、自分のガイド活動とつながる学びがあったと話し、世界平和にどう貢献するかを考えるきっかけになったという。</p><p>広島在住の参加者は、広島のことを学ぶなかで感じていた恥ずかしさに触れた。話を聞いて、苦しみやつらさだけでなく、普通に生活していいのだと思えて安心した、と語った。</p></section><section id="ch8"><h2 class="chap mincho">7. 打ち上げで聞いた、ガイドの組み立て方</h2><div class="summary">ツアーのあと、石飛さんがガイドの工夫を語る。</div><p>ツアーのあとの会話では、各地のガイドが互いのツアーを訪ね、案内し合う文化を作りたい、という話も出た。そのなかで、ユウキが「同じツアーを続けて、新鮮さを保てるのか。新しい角度はどう取り入れているのか」と尋ねた。</p><p>石飛さんの答えは、ゲストの関心に合わせて話す角度や内容を変える、ということだった。<mark>知っていることを全部話すのではなく、その場に合う分だけを選ぶ</mark>。気になったものを調べ、どう話せば面白くなるかを想像するのが習慣になっていて、知識を入れるだけでなく、伝え方まで考えることが大事だという。</p><p>ガイドはアーティストのような仕事だ、とも話した。導入から展開、山場まで構成を考え、参加者に向けてライブをする感覚で案内している。原爆ドームがよく見える位置へ参加者を誘導するのも、その一つだ。一生に一度かもしれない時間を預かるのだから、情報を伝えるだけでなく、感動につながる見せ方を考える。</p><p>反応が薄い参加者にも問いかけ、会話のなかに歴史を自然に織り込む。グループ内で発言が偏らないよう、ほかの人にも話を振る。話し出しそうな人を見て促したり、詳しい人に「教えてください」と頼んだりもする。<mark>ツアー全体を構成し、参加者に向けてライブをする</mark>という言葉が、この一日の案内そのものだった。</p><p>---</p><p>この記事の元になった旅の記録（写真・行程・ルート）は、つあろぐのページにまとめています。</p><p>→ [電動自転車でめぐる広島ピースツアー（つあろぐ）](<a href="https://yukitchy.github.io/hiroshima-tsuarogu-preview/" target="_blank" rel="noopener">https://yukitchy.github.io/hiroshima-tsuarogu-preview/</a>)</p></section>
+
+
+<div class="prevnext"></div>
+
+</div>
+<div class="miniplayer" id="mp" style="--c:#c0392b">
+  <button class="mp-btn" id="mpBtn" aria-label="再生/停止">▶</button>
+  <div class="mp-info">
+    <div class="mp-title"><span class="mq">日常をつなぐ</span></div>
+    <div class="mp-time"><span id="mpCur">0:00</span> / <span id="mpDur">--:--</span></div>
+  </div>
+  <div class="mp-seekwrap"><input class="mp-seek" id="mpSeek" type="range" min="0" max="100" step="0.1" value="0" aria-label="シーク"><div class="mp-marks" id="mpMarks"></div></div>
+  <button class="mp-chap" id="mpChap" title="チャプター一覧" aria-label="チャプター一覧">☰</button>
+  <button class="mp-rate" id="mpRate">1.0x</button>
+</div>
+<div class="chapsheet" id="chapSheet" hidden></div>
+
+<script>const CHAPS=[];</script>
+
+<footer>よみもの文庫 Podcast館 ・ ユウキPodcast文庫</footer>
+<script>
+// 書斎（本棚＋再生リスト）: この回を端末のlocalStorageに出し入れ
+(function(){
+  var K="bunko_shelf",btn=document.getElementById('shelfSave');
+  if(!btn||typeof BOOK==='undefined')return;
+  function load(){try{return JSON.parse(localStorage.getItem(K))||[]}catch(e){return[]}}
+  function saveA(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}}
+  function idx(a){for(var i=0;i<a.length;i++){if(a[i]&&a[i].u===BOOK.u)return i;}return -1;}
+  function reflect(){var on=idx(load())>=0;btn.dataset.on=on?'1':'0';
+    btn.textContent=on?'✓ プレイリストに追加済み':'＋ プレイリストに追加';}
+  window.toggleShelf=function(){var a=load(),i=idx(a);
+    if(i>=0){a.splice(i,1);}else{a.unshift(Object.assign({at:+new Date},BOOK));}
+    saveA(a);reflect();};
+  reflect();
+})();
+document.querySelectorAll('[data-tag]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  location.href='../../#tag='+encodeURIComponent(a.dataset.tag);
+}));
+// トップの名言カードからのジャンプ受け口（#q=セリフ断片 → 該当発言へスクロール&ハイライト）
+(function(){
+  if(!location.hash.startsWith('#q='))return;
+  let q='';try{q=decodeURIComponent(location.hash.slice(3));}catch(err){return;}
+  if(!q)return;
+  const norm=s=>s.replace(/\s+/g,'');
+  const el=[...document.querySelectorAll('.bubble')].find(b=>norm(b.textContent).includes(norm(q)));
+  if(el)setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('qhit');},250);
+})();
+// 目次: タップで該当章までスクロール（頭出し自体は下のミニプレーヤー側で追加）
+(function(){
+  document.querySelectorAll('.tocitem').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();
+    const target=document.getElementById(a.getAttribute('href').slice(1));
+    if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+  }));
+})();
+// Spotify埋め込みの回タイトル：はみ出す時だけ左へ流してループ（収まる時は静止）
+(function(){
+  const box=document.querySelector('.sptitle'),el=box&&box.querySelector('.sptq');
+  if(!el)return;
+  const base=el.textContent;
+  requestAnimationFrame(()=>{
+    if(el.scrollWidth>box.clientWidth+2){
+      el.textContent=base+'\u3000\u3000\u3000'+base+'\u3000\u3000\u3000';
+      el.classList.add('roll');
+    }
+  });
+})();
+(function(){
+  const au=document.getElementById('mpAudio'); if(!au||!au.getAttribute('src'))return;
+  const btn=document.getElementById('mpBtn'),seek=document.getElementById('mpSeek'),
+        cur=document.getElementById('mpCur'),dur=document.getElementById('mpDur'),
+        rate=document.getElementById('mpRate');
+  const mpTitle=document.querySelector('.mp-title'),bookTitle=mpTitle?mpTitle.textContent.trim():'';
+  const mq=mpTitle?mpTitle.querySelector('.mq'):null;
+  // はみ出す時だけ本文を2連結して左流しループ、収まる時は静止
+  function setTitle(t){
+    if(!mq){return;}
+    mq.classList.remove('roll');
+    mq.textContent=t;
+    requestAnimationFrame(()=>{
+      if(mq.scrollWidth>mpTitle.clientWidth+2){
+        mq.textContent=t+'　　　'+t+'　　　';
+        mq.classList.add('roll');
+      }
+    });
+  }
+  setTitle(bookTitle);
+  // 再生位置の章名（h2から🎧チップを除いたテキスト）。無ければ book_title。
+  function chapTitle(bub){
+    if(!bub)return bookTitle;
+    const sec=bub.closest('section'),h2=sec&&sec.querySelector('h2');
+    if(!h2)return bookTitle;
+    const clone=h2.cloneNode(true);
+    return clone.textContent.trim()||bookTitle;
+  }
+  const fmt=s=>{s=Math.floor(s);const m=Math.floor(s/60),h=Math.floor(m/60);
+    return (h?h+':'+String(m%60).padStart(2,'0'):m)+':'+String(s%60).padStart(2,'0');};
+  const rates=[1,1.25,1.5,2];let ri=0,drag=false;
+  // シーク共通処理：旧位置の音を止めてからシーク→完了(seeked)後に再生し二重再生を防ぐ
+  function seekTo(t,autoplay){
+    const wantPlay=(autoplay===undefined)?!au.paused:autoplay;
+    const doSeek=()=>{
+      au.pause();
+      try{au.currentTime=t;}catch(e){}
+      if(wantPlay)au.addEventListener('seeked',function h(){au.removeEventListener('seeked',h);au.play();},{once:true});
+    };
+    if(au.readyState>=1){doSeek();}
+    else{au.addEventListener('loadedmetadata',doSeek,{once:true});au.load();}
+  }
+  // ミニプレーヤー再生時、上のSpotify埋め込みを停止（iframeはpause不可なのでsrc再読込でリセット）。初回1回だけ。
+  let spStopped=false;
+  au.addEventListener('play',function(){
+    if(spStopped)return; spStopped=true;
+    const ifr=document.querySelector('.spembed');
+    if(ifr){try{ifr.src=ifr.src;}catch(e){}}
+  });
+  btn.onclick=()=>au.paused?au.play():au.pause();
+  au.onplay=()=>{btn.textContent='❚❚';setTitle(chapTitle(activeBub));};
+  au.onpause=()=>{btn.textContent='▶';setTitle(bookTitle);};
+  au.onloadedmetadata=()=>dur.textContent=fmt(au.duration);
+  au.ontimeupdate=()=>{cur.textContent=fmt(au.currentTime);
+    if(!drag&&au.duration)seek.value=au.currentTime/au.duration*100;};
+  seek.oninput=()=>drag=true;
+  seek.onchange=()=>{drag=false;if(au.duration)seekTo(seek.value/100*au.duration);};
+  rate.onclick=()=>{ri=(ri+1)%rates.length;au.playbackRate=rates[ri];
+    rate.textContent=rates[ri].toFixed(2).replace(/0+$/,'').replace(/\.$/,'.0')+'x';};
+  document.querySelectorAll('.tsc').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault();
+    seekTo(parseInt(a.dataset.sec,10)||0,true);
+    setFollow(true);
+  }));
+  document.querySelectorAll('.bubble[data-sec] .say').forEach(s=>s.addEventListener('click',()=>{
+    if(window.getSelection&&String(window.getSelection())) return;
+    seekTo(parseInt(s.closest('.bubble').dataset.sec,10)||0,true);
+    setFollow(true);
+  }));
+  // 目次: audioがあれば頭出しも行う（スクロール自体は外側の即時関数が担当）
+  document.querySelectorAll('.tocitem').forEach(a=>a.addEventListener('click',()=>{
+    seekTo(parseInt(a.dataset.sec,10)||0,true);
+    setFollow(true);
+  }));
+  // チャプター: シークバー上の目盛り＋一覧シートから頭出し
+  const chapBtn=document.getElementById('mpChap'),sheet=document.getElementById('chapSheet'),
+        marksBox=document.getElementById('mpMarks');
+  if(chapBtn&&sheet&&typeof CHAPS!=='undefined'&&CHAPS.length){
+    function renderMarks(){
+      if(!au.duration||!marksBox)return;
+      marksBox.innerHTML=CHAPS.map(c=>
+        `<i class="mp-mark" style="left:${(c.t/au.duration*100).toFixed(2)}%"></i>`).join('');
+    }
+    au.addEventListener('loadedmetadata',renderMarks);
+    if(au.readyState>=1)renderMarks();
+    sheet.innerHTML=CHAPS.map((c,i)=>
+      `<button class="chapitem" data-i="${i}"><span class="ct">${fmt(c.t)}</span><span>${c.n}</span></button>`).join('');
+    chapBtn.onclick=(e)=>{e.stopPropagation();sheet.hidden=!sheet.hidden;};
+    document.addEventListener('click',e=>{
+      if(!sheet.hidden&&!sheet.contains(e.target))sheet.hidden=true;});
+    sheet.querySelectorAll('.chapitem').forEach(b=>b.onclick=()=>{
+      seekTo(CHAPS[+b.dataset.i].t,true);
+      setFollow(true);sheet.hidden=true;});
+    au.addEventListener('timeupdate',()=>{
+      if(sheet.hidden)return;
+      let idx=-1;CHAPS.forEach((c,i)=>{if(c.t<=au.currentTime)idx=i;});
+      sheet.querySelectorAll('.chapitem').forEach((b,i)=>b.classList.toggle('now',i===idx));});
+    // 目次の現在章ハイライト（idで対応）
+    const tocEls={};
+    document.querySelectorAll('.tocitem').forEach(a=>{tocEls[a.getAttribute('href').slice(1)]=a;});
+    au.addEventListener('timeupdate',()=>{
+      let curId=null;CHAPS.forEach(c=>{if(c.t<=au.currentTime)curId=c.id;});
+      Object.keys(tocEls).forEach(id=>tocEls[id].classList.toggle('now',id===curId));});
+  }else if(chapBtn){chapBtn.style.display='none';}
+  // 再生追従スクロール（カラオケ式）
+  const marks=[...document.querySelectorAll('.bubble[data-sec]')]
+    .map(b=>({sec:parseInt(b.dataset.sec,10)||0,bub:b}))
+    .sort((x,y)=>x.sec-y.sec);
+  let follow=true, activeBub=null;
+  // 追従は自動（再生中はページが再生位置を追う／手動スクロールしたら自動オフ）
+  function setFollow(v){follow=v;}
+  ['wheel','touchmove'].forEach(ev=>window.addEventListener(ev,()=>{
+    if(!au.paused&&follow)setFollow(false);},{passive:true}));
+  au.addEventListener('timeupdate',()=>{
+    if(!marks.length)return;
+    const t=au.currentTime;
+    let m=null;
+    for(const x of marks){if(x.sec<=t)m=x;else break;}
+    const bub=m?m.bub:null;
+    if(bub!==activeBub){
+      if(activeBub)activeBub.classList.remove('playing');
+      activeBub=bub;
+      if(mpTitle&&!au.paused)setTitle(chapTitle(activeBub));
+      if(activeBub){activeBub.classList.add('playing');
+        if(follow&&!au.paused)activeBub.scrollIntoView({behavior:'smooth',block:'center'});}
+    }
+  });
+})();
+// 高評価ガイドのポップアップ（★ 高評価をつける）
+(function(){
+  const modal=document.getElementById('rateModal');if(!modal)return;
+  const rate=document.querySelector('.spbtn.rate');
+  const close=()=>{modal.hidden=true;};
+  if(rate)rate.addEventListener('click',e=>{e.preventDefault();modal.hidden=false;});
+  const x=document.getElementById('rmClose'),c=document.getElementById('rmCancel');
+  if(x)x.onclick=close; if(c)c.onclick=close;
+  modal.addEventListener('click',e=>{if(e.target===modal)close();});
+})();
+</script><script>
+(function(){
+  const PEN_SHOW="hiroshima";
+  const key='pen:'+PEN_SHOW;
+  const q=new URLSearchParams(location.search).get('pen');
+  if(q)localStorage.setItem(key,q);
+  const token=localStorage.getItem(key);
+  if(!token)return;
+  const scope=document.querySelector('.wrap')||document.body;
+  const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  // 常時表示の小さなモード表示（操作不可）
+  const badge=document.createElement('div');
+  badge.className='pen-badge';badge.textContent='🖋 赤ペンモード';
+  document.body.appendChild(badge);
+  // 選択位置に出るインライン・ボタン
+  const fab=document.createElement('button');
+  fab.className='pen-fab';fab.textContent='🖋 ここに赤ペン';fab.hidden=true;
+  document.body.appendChild(fab);
+  let quote='';
+  function inScope(sel){
+    if(!sel.rangeCount)return false;
+    const n=sel.getRangeAt(0).commonAncestorContainer;
+    const el=n.nodeType===1?n:n.parentElement;
+    return !!(el&&scope.contains(el));
+  }
+  function hideFab(){fab.hidden=true;}
+  function placeFab(){
+    const sel=window.getSelection();
+    const s=sel?sel.toString().trim():'';
+    if(s.length<1||!inScope(sel)){quote='';hideFab();return;}
+    quote=s.slice(0,200);
+    const r=sel.getRangeAt(0).getBoundingClientRect();
+    if(!r||(!r.width&&!r.height)){hideFab();return;}
+    fab.hidden=false;
+    let left=r.left+window.scrollX+r.width/2-fab.offsetWidth/2;
+    const maxL=window.scrollX+document.documentElement.clientWidth-fab.offsetWidth-8;
+    left=Math.max(window.scrollX+8,Math.min(left,maxL));
+    let top=r.top+window.scrollY-fab.offsetHeight-8;
+    if(top<window.scrollY+4)top=r.bottom+window.scrollY+8;
+    fab.style.left=left+'px';fab.style.top=top+'px';
+  }
+  ['mouseup','touchend'].forEach(ev=>document.addEventListener(ev,()=>setTimeout(placeFab,10)));
+  document.addEventListener('selectionchange',()=>{
+    const sel=window.getSelection();const s=sel?sel.toString().trim():'';
+    if(!s||!inScope(sel)){quote='';hideFab();}
+  });
+  ['scroll','resize'].forEach(ev=>window.addEventListener(ev,hideFab,{passive:true}));
+  fab.addEventListener('mousedown',e=>e.preventDefault());   // 選択を保持
+  fab.onclick=(e)=>{e.stopPropagation();openCard();};
+  function openCard(){
+    const q0=quote;hideFab();
+    const old=document.getElementById('penModal');if(old)old.remove();
+    const modal=document.createElement('div');
+    modal.className='pen-modal';modal.id='penModal';
+    modal.innerHTML='<div class="pen-card">'
+      +'<h3>🖋 ここに赤ペン</h3>'
+      +'<div class="pen-quote">「'+esc(q0)+'」</div>'
+      +'<textarea placeholder="どう直す？（例: エアビー → Airbnb）／ 補足コメントでもOK"></textarea>'
+      +'<div class="pen-err" hidden></div>'
+      +'<div class="pen-actions"><button class="pen-cancel">キャンセル</button>'
+      +'<button class="pen-send">送信</button></div></div>';
+    document.body.appendChild(modal);
+    modal.addEventListener('click',e=>{if(e.target===modal)modal.remove();});
+    modal.querySelector('.pen-cancel').onclick=()=>modal.remove();
+    const ta=modal.querySelector('textarea');ta.focus();
+    modal.querySelector('.pen-send').onclick=()=>{
+      const errEl=modal.querySelector('.pen-err');errEl.hidden=true;
+      fetch('/api/akapen',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({show:PEN_SHOW,path:location.pathname,quote:q0,
+          comment:ta.value,pen:token,token:token,ua:navigator.userAgent})})
+        .then(res=>{
+          if(!res.ok)throw new Error('ng');
+          modal.remove();
+          const t=document.createElement('div');
+          t.className='pen-toast';t.textContent='送信しました。ありがとうございます!';
+          document.body.appendChild(t);setTimeout(()=>t.remove(),3000);
+        })
+        .catch(()=>{errEl.hidden=false;errEl.textContent='送信に失敗しました。もう一度お試しください。';});
+    };
+  }
+})();
+</script>
+</body></html>
